@@ -30,7 +30,8 @@ similarity of those structural fingerprints, the same score as dry4clj.
 Prints a report and writes .metrics/dry.edn.
 
 Languages: Clojure (.clj .cljc .cljs .cljd .bb), Java (.java), Go (.go),
-TypeScript (.ts .tsx .mts .cts), Rust (.rs), Python (.py), Swift (.swift).
+TypeScript and JavaScript (.ts .tsx .mts .cts .js .jsx .mjs .cjs),
+Rust (.rs), Python (.py), Swift (.swift).
 
 Options:
   -h, --help                    Print this help and exit.
